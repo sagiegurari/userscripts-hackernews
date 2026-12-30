@@ -1,5 +1,6 @@
 # userscripts-hackernews
 
+[![CI](https://github.com/sagiegurari/userscripts-hackernews/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/userscripts-hackernews/actions/workflows/ci.yml)
 Improved mobile usability and modern styling for Hackernews.
 Features Include:
 * Dark Mode Style
